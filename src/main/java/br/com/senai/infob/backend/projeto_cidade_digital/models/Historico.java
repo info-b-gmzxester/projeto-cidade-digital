@@ -37,62 +37,75 @@ public class Historico {
     @JoinColumn(name = "id_solicitacao")
     private Solicitacao solicitacao;
 
-    @ManyToOne
-    @JoinColumn(name = "id_usuario")
-    private Usuario responsavel;
-
-    public Historico() {
-    }
 
     public Historico(Integer id, String statusAnterior, String novoStatus, String observacao,
-            LocalDateTime dataalteracao) {
+            LocalDateTime dataalteracao, Solicitacao solicitacao) {
         this.id = id;
         this.statusAnterior = statusAnterior;
         this.novoStatus = novoStatus;
         this.observacao = observacao;
         this.dataalteracao = dataalteracao;
+        this.solicitacao = solicitacao;
     }
 
     public Integer getId() {
         return id;
     }
 
+
     public void setId(Integer id) {
         this.id = id;
     }
+
 
     public String getStatusAnterior() {
         return statusAnterior;
     }
 
+
     public void setStatusAnterior(String statusAnterior) {
         this.statusAnterior = statusAnterior;
     }
+
 
     public String getNovoStatus() {
         return novoStatus;
     }
 
+
     public void setNovoStatus(String novoStatus) {
         this.novoStatus = novoStatus;
     }
+
 
     public String getObservacao() {
         return observacao;
     }
 
+
     public void setObservacao(String observacao) {
         this.observacao = observacao;
     }
+
 
     public LocalDateTime getDataalteracao() {
         return dataalteracao;
     }
 
+
     public void setDataalteracao(LocalDateTime dataalteracao) {
         this.dataalteracao = dataalteracao;
     }
 
-    
+
+    public Solicitacao getSolicitacao() {
+        return solicitacao;
+    }
+
+
+    public void setSolicitacao(Solicitacao solicitacao) {
+        this.solicitacao = solicitacao;
+    }
+
     
 }
