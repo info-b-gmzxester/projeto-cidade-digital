@@ -12,6 +12,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import br.com.senai.infob.backend.projeto_cidade_digital.models.Setor;
 import br.com.senai.infob.backend.projeto_cidade_digital.services.SetorService;
 
 @RestController
