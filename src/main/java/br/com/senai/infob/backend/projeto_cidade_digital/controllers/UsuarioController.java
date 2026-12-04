@@ -11,7 +11,6 @@ import org.springframework.web.bind.annotation.RestController;
 
 import br.com.senai.infob.backend.projeto_cidade_digital.services.UsuarioService;
 
-
 @RestController
 @RequestMapping("/usuarios")
 public class UsuarioController {

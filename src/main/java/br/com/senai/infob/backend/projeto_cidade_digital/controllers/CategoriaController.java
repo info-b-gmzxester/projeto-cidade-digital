@@ -14,7 +14,6 @@ import org.springframework.web.bind.annotation.RestController;
 
 import br.com.senai.infob.backend.projeto_cidade_digital.services.CategoriaService;
 
-
 @RestController
 @RequestMapping("/categorias")
 public class CategoriaController {
