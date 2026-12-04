@@ -40,6 +40,85 @@ public class Solicitacao {
     @Column (name="status")
     private String status;
 
+    public Solicitacao() {
+    }
+
+    public Solicitacao(Integer id, String protocolo, String titulo, String descricao, String endereco, String bairro,
+            LocalDateTime dataCriacao, String status) {
+        this.id = id;
+        this.protocolo = protocolo;
+        this.titulo = titulo;
+        this.descricao = descricao;
+        this.endereco = endereco;
+        this.bairro = bairro;
+        this.dataCriacao = dataCriacao;
+        this.status = status;
+    }
+
+    public Integer getId() {
+        return id;
+    }
+
+    public void setId(Integer id) {
+        this.id = id;
+    }
+
+    public String getProtocolo() {
+        return protocolo;
+    }
+
+    public void setProtocolo(String protocolo) {
+        this.protocolo = protocolo;
+    }
+
+    public String getTitulo() {
+        return titulo;
+    }
+
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
+    }
+
+    public String getDescricao() {
+        return descricao;
+    }
+
+    public void setDescricao(String descricao) {
+        this.descricao = descricao;
+    }
+
+    public String getEndereco() {
+        return endereco;
+    }
+
+    public void setEndereco(String endereco) {
+        this.endereco = endereco;
+    }
+
+    public String getBairro() {
+        return bairro;
+    }
+
+    public void setBairro(String bairro) {
+        this.bairro = bairro;
+    }
+
+    public LocalDateTime getDataCriacao() {
+        return dataCriacao;
+    }
+
+    public void setDataCriacao(LocalDateTime dataCriacao) {
+        this.dataCriacao = dataCriacao;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
   
 
 
