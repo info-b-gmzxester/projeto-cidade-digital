@@ -58,9 +58,9 @@ public class Solicitacao {
 
     public Solicitacao() {
     }
-
+    
     public Solicitacao(Integer id, String protocolo, String titulo, String descricao, String endereco, String bairro,
-            LocalDateTime dataCriacao, String status) {
+            LocalDateTime dataCriacao, String status, Usuario usuario, Categoria categoria, Setor setor) {
         this.id = id;
         this.protocolo = protocolo;
         this.titulo = titulo;
@@ -69,6 +69,9 @@ public class Solicitacao {
         this.bairro = bairro;
         this.dataCriacao = dataCriacao;
         this.status = status;
+        this.usuario = usuario;
+        this.categoria = categoria;
+        this.setor = setor;
     }
 
     public Integer getId() {
@@ -135,10 +138,29 @@ public class Solicitacao {
         this.status = status;
     }
 
-  
+    public Usuario getUsuario() {
+        return usuario;
+    }
 
+    public void setUsuario(Usuario usuario) {
+        this.usuario = usuario;
+    }
 
+    public Categoria getCategoria() {
+        return categoria;
+    }
 
+    public void setCategoria(Categoria categoria) {
+        this.categoria = categoria;
+    }
+
+    public Setor getSetor() {
+        return setor;
+    }
+
+    public void setSetor(Setor setor) {
+        this.setor = setor;
+    }
 
     
 }
