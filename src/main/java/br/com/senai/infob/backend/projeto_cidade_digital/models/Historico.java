@@ -31,20 +31,22 @@ public class Historico {
     private String observacao;
 
     @Column (name="dataAlteracao")
-    private LocalDateTime dataalteracao;
+    private LocalDateTime dataAlteracao;
 
     @ManyToOne
     @JoinColumn(name = "id_solicitacao")
     private Solicitacao solicitacao;
 
+    public Historico() {
+    }
 
     public Historico(Integer id, String statusAnterior, String novoStatus, String observacao,
-            LocalDateTime dataalteracao, Solicitacao solicitacao) {
+            LocalDateTime dataAlteracao, Solicitacao solicitacao) {
         this.id = id;
         this.statusAnterior = statusAnterior;
         this.novoStatus = novoStatus;
         this.observacao = observacao;
-        this.dataalteracao = dataalteracao;
+        this.dataAlteracao = dataAlteracao;
         this.solicitacao = solicitacao;
     }
 
@@ -88,13 +90,13 @@ public class Historico {
     }
 
 
-    public LocalDateTime getDataalteracao() {
-        return dataalteracao;
+    public LocalDateTime getDataAlteracao() {
+        return dataAlteracao;
     }
 
 
-    public void setDataalteracao(LocalDateTime dataalteracao) {
-        this.dataalteracao = dataalteracao;
+    public void setDataAlteracao(LocalDateTime dataAlteracao) {
+        this.dataAlteracao = dataAlteracao;
     }
 
 
