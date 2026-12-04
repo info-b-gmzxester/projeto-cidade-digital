@@ -5,6 +5,9 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+import br.com.senai.infob.backend.projeto_cidade_digital.models.Setor;
+import br.com.senai.infob.backend.projeto_cidade_digital.repositories.SetorRepository;
+
 @Service
 public class SetorService {
 

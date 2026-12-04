@@ -6,6 +6,9 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+import br.com.senai.infob.backend.projeto_cidade_digital.models.Historico;
+import br.com.senai.infob.backend.projeto_cidade_digital.repositories.HistoricoRepository;
+
 @Service
 public class HistoricoService {
 

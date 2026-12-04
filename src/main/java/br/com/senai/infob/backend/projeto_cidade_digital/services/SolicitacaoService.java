@@ -6,6 +6,13 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+import br.com.senai.infob.backend.projeto_cidade_digital.models.Historico;
+import br.com.senai.infob.backend.projeto_cidade_digital.models.Setor;
+import br.com.senai.infob.backend.projeto_cidade_digital.models.Solicitacao;
+import br.com.senai.infob.backend.projeto_cidade_digital.repositories.HistoricoRepository;
+import br.com.senai.infob.backend.projeto_cidade_digital.repositories.SetorRepository;
+import br.com.senai.infob.backend.projeto_cidade_digital.repositories.SolicitacaoRepository;
+
 @Service
 public class SolicitacaoService {
 
@@ -14,6 +21,9 @@ public class SolicitacaoService {
 
     @Autowired
     private HistoricoRepository historicoRepository;
+
+    @Autowired
+    private SetorRepository setorRepository;
 
     public Long contar() {
         return solicitacaoRepository.count();
