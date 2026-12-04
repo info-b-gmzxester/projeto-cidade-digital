@@ -28,6 +28,7 @@ public class Categoria {
 
     public Categoria() {
     }
+    
 
     public Categoria(Integer id, String nome, String descricao, Boolean ativa) {
         this.id = id;
